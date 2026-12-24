@@ -1,0 +1,13 @@
+.env
+redmine.env
+.venv/
+__pycache__/
+*.pyc
+
+# данные (могут содержать чувствительное)
+raw/
+wiki_md/
+dataset/
+seclib/
+download/
+*.log
